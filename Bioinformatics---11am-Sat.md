@@ -9,10 +9,11 @@ About 16 people around.
 * JabRef
 * PEcAn project
 
+## Topics discussed
 
-(FAIR) computational models (reuse)
-data integration
-microservices
-ELIXIR was mentioned
-Keeping data private, moving the computation
+* (FAIR) computational models (reuse)
+* data integration
+* microservices
+* ELIXIR was mentioned
+* Keeping data private, moving the computation
 
