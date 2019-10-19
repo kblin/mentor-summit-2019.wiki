@@ -1,0 +1,23 @@
+### Managing short term contributors 
+
+- short term contributors are both valued but also a drain at the same time (helping beginners get started over and over)
+  - GitHub saved replies can help
+- Long term contributors would be better for most people 
+- What helps keep people involved?
+    - collaboration cafe - video calls where anyone can join and hack together (credit @kirstiejane on the turing way)
+    - Publiclab brings in first timers and then encourages them to add info and welcome other first timers https://code.publiclab.org/#r=all
+- mention contributors in the changelog - this improves engagement! 
+- ask new contributors their opinions / thoughts on related issues. Can they review a related PR? 
+  - new reviewers may need mentoring and new reviewers may need their own reviews reviewed. 
+  - CoC if reviewers are not okay for any reason. 
+- JJ: Monitor forks of your project - if there are changes, try to involve them. 
+  - Oleg: The GitHub network tab is helpful for this. Use GitHub saved replies to invite them. 
+- Arav - Q: how do you minimise the time to pull people in, the amount of time to first commit? 
+  - Oleg: lots of examples and tutorials. 
+  - Yo: some repos are too big for new timers - take too long to onboard. Focus on smaller easier repos to bring newbies on. 
+    - It's also possible to make contributions and just assume that the CI / linter etc. will catch errors (e.g. the contributor doesn't need to build the project in order to contribute since there is CI that can check their work. Good for typos and small changes)
+  - Nabil - it's possible to recommend people contribute to other repos that aren't yours to get up to speed! 
+- Q: How do you onboard people o your projects - how do you find contributors? 
+  - Oleg: If GitHub, tag labels with hacktoberfest, first-timers-only. If the project doesn't use GitHub (such as Jenkins, who uses Jira), this is much harder. 
+  - Freso Metabrainz - we also use Jira. They have many non-code contributions.
+  - In both cases non-github bug trackers rely on external links into Jira rather than relying on passive discovery of issues. 
