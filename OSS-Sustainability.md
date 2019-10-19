@@ -13,6 +13,7 @@ How to get more contributors
 
 
 **Contributor Issues**
+
 Growth of contributor base
 How to keep the project Interesting
 
@@ -30,6 +31,7 @@ Competition
 Freedom to develop niche project in the org. Break the barrier
 
 **Maintainer Issues**
+
 Dependency on key maintainer
 
 Job: 
@@ -46,7 +48,8 @@ Social currency - focus on what code you contribute. Documentation, planning, ot
 
 Maintainer not good at reviewing. Maybe they were a previous contributor. Not everyone a willing in maintainer. They just own repository.
 
-Organizational Resilience:
+**Organizational Resilience:**
+
 Not registered as not for project - need an umbrella foundation (Open Collective)
 
 Toxic People
@@ -80,4 +83,4 @@ Individual Relationships
 
 Regional Meetups
 
-
+Healthy Dose of idealogy - connecting people and understand why they do the work they do.
