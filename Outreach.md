@@ -7,6 +7,8 @@ A page for resources on outreach, diversity, inclusivity, and related topics!
 * Bridge Foundry (`@bridgefoundry` on Twitter)
 * NumFOCUS Diversity and Inclusion in Scientific Computing (DISC) - [mailing list](https://groups.google.com/a/numfocus.org/forum/#!forum/disc/join), [website](https://numfocus.org/programs/diversity-inclusion)
 * Rails Girls Nairobi https://twitter.com/railsgirlsnbo
+* 500 Women Scientists (for possible outreach to scientific communities) https://twitter.com/500womensci
+
 * add more and help organize the page!
 
 # Resources and tools
