@@ -1,5 +1,7 @@
 A page for resources on outreach, diversity, inclusivity, and related topics!
 
+Suggested new/long-term home for this list: https://publiclab.org/software-outreach#Resources (by @jywarren)
+
 # Orgs and programs
 
 * https://Outreachy.org
