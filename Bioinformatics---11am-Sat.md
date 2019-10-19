@@ -16,4 +16,5 @@ About 16 people around.
 * microservices
 * ELIXIR was mentioned
 * Keeping data private, moving the computation
+* dockers with the latest patches
 
