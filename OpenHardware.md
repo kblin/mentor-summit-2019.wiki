@@ -12,3 +12,10 @@ What is Open Hardware
 * A good compromise might be to use FPGAs to avoid vendor lock-in for non-standard parts.
 * Works best for "dumb" or passive components
 
+How to get started
+------------------
+
+* Good FLOSS tools for PCB design
+  * [KiCad](http://www.kicad-pcb.org/), powerful, but a bit complicated
+  * [Fritzing](https://fritzing.org/home/), probably easier for hobbyists, a bit more limited
+* FLOSS tooling for FPGAs still need some work, but is getting there
