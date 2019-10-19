@@ -16,3 +16,4 @@ A page for resources on outreach, diversity, inclusivity, and related topics!
 * [DISCOVER Cookbook](https://discover-cookbook.numfocus.org/) for inclusive events (NumFOCUS DISC Program resource)
 * OpenDemographics 
 https://github.com/drnikki/open-demographics
+* https://publiclab.org/software-outreach [@PublicLab](http://twitter.com/publiclab)
