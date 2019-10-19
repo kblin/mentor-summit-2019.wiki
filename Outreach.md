@@ -1,5 +1,5 @@
 A page for resources on outreach, diversity, inclusivity, and related topics!
 
-* Outreachy.org
-* Mozilla Diversity and Inclusion
+* https://Outreachy.org
+* [Mozilla Diversity and Inclusion](https://wiki.mozilla.org/Diversity_and_Inclusion_for_Communities_and_Contributors)
 * add more and help organize the page!
