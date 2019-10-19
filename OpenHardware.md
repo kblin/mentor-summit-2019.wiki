@@ -19,3 +19,14 @@ How to get started
   * [KiCad](http://www.kicad-pcb.org/), powerful, but a bit complicated
   * [Fritzing](https://fritzing.org/home/), probably easier for hobbyists, a bit more limited
 * FLOSS tooling for FPGAs still need some work, but is getting there
+
+
+Open Hardware and Security/Privacy
+----------------------------------
+* IoT might be a great place for Open Hardware that is secure and privacy aware
+
+
+How do we get a "Google Summer of Hardware"?
+--------------------------------------------
+* Still need a critical mass
+* Connect with the Maker community
