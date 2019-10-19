@@ -1,9 +1,13 @@
-Long introduction Round
+# Long introduction Round
 
-Open Bioinfo Foundation
-cBioPortal
-JabRef
-PEcAn project
+About 16 people around.
+
+## Represented mentoring organisations
+
+* Open Bioinfo Foundation
+* cBioPortal
+* JabRef
+* PEcAn project
 
 
 (FAIR) computational models (reuse)
