@@ -6,6 +6,7 @@ A page for resources on outreach, diversity, inclusivity, and related topics!
 * [Mozilla Diversity and Inclusion](https://wiki.mozilla.org/Diversity_and_Inclusion_for_Communities_and_Contributors)
 * Bridge Foundry (`@bridgefoundry` on Twitter)
 * NumFOCUS Diversity and Inclusion in Scientific Computing (DISC) - [mailing list](https://groups.google.com/a/numfocus.org/forum/#!forum/disc/join), [website](https://numfocus.org/programs/diversity-inclusion)
+* Rails Girls Nairobi https://twitter.com/railsgirlsnbo
 * add more and help organize the page!
 
 # Resources and tools
